@@ -1,1 +1,2 @@
 This is file2.txt, in its original state.
+Additional line of code in file3.
